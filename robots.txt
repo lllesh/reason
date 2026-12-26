@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faithful-reason-814403.framer.app/sitemap.xml
